@@ -1,4 +1,3 @@
-# DICI Games – yasal sayfalar
+# Taşındı / Moved
 
-DICI oyunlarının gizlilik politikası ve kullanım şartları (GitHub Pages).
-Kaynak metinler oyun deposundaki `legal/` klasöründedir.
+DICI Games sayfaları artık https://dicigames.github.io adresinde. Bu depo eski bağlantılar için yönlendirme olarak kalır.
